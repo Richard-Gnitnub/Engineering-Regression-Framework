@@ -1,0 +1,32 @@
+{
+  "check": "specification-integrity",
+  "status": "PASS",
+  "python": "3.13.5",
+  "trusted_base_used": false,
+  "errors": []
+}
+test_clean_candidate (test_spec_integrity.SpecificationIntegrityTests.test_clean_candidate) ... ok
+test_duplicate_section (test_spec_integrity.SpecificationIntegrityTests.test_duplicate_section) ... ok
+test_invalid_json (test_spec_integrity.SpecificationIntegrityTests.test_invalid_json) ... ok
+test_missing_manifest (test_spec_integrity.SpecificationIntegrityTests.test_missing_manifest) ... ok
+test_missing_protected_inventory (test_spec_integrity.SpecificationIntegrityTests.test_missing_protected_inventory) ... ok
+test_missing_section (test_spec_integrity.SpecificationIntegrityTests.test_missing_section) ... ok
+test_missing_spec (test_spec_integrity.SpecificationIntegrityTests.test_missing_spec) ... ok
+test_missing_test_suite (test_spec_integrity.SpecificationIntegrityTests.test_missing_test_suite) ... ok
+test_modified_codeowners (test_spec_integrity.SpecificationIntegrityTests.test_modified_codeowners) ... ok
+test_modified_verifier (test_spec_integrity.SpecificationIntegrityTests.test_modified_verifier) ... ok
+test_modified_workflow (test_spec_integrity.SpecificationIntegrityTests.test_modified_workflow) ... ok
+test_release_gate_weakened (test_spec_integrity.SpecificationIntegrityTests.test_release_gate_weakened) ... ok
+test_removed_fixing_holes (test_spec_integrity.SpecificationIntegrityTests.test_removed_fixing_holes) ... ok
+test_removed_holding_tabs (test_spec_integrity.SpecificationIntegrityTests.test_removed_holding_tabs) ... ok
+test_removed_pycharm_test_config (test_spec_integrity.SpecificationIntegrityTests.test_removed_pycharm_test_config) ... ok
+test_resealed_candidate_rejected (test_spec_integrity.SpecificationIntegrityTests.test_resealed_candidate_rejected) ... ok
+test_weakened_owner_approval (test_spec_integrity.SpecificationIntegrityTests.test_weakened_owner_approval) ... ok
+test_weakened_self_regression (test_spec_integrity.SpecificationIntegrityTests.test_weakened_self_regression) ... ok
+test_zero_discovery_rejected (test_spec_integrity.SpecificationIntegrityTests.test_zero_discovery_rejected) ... FAIL: zero regression tests discovered
+ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.092s
+
+OK
