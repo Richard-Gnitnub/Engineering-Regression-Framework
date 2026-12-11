@@ -1,0 +1,94 @@
+{
+  "version": "R01",
+  "status": "candidate-owner-review-required",
+  "files": {
+    ".github/CODEOWNERS": "7eca5eb328ccbd7758508e03d20f89d0cb86decbea23249079231d9f9263b022",
+    ".github/workflows/spec-regression.yml": "6a88e787cc7226b7b830c9beb9ab06f591daadbfe86ffd99724166044b28be40",
+    ".run/Specification regression tests.run.xml": "11fbe268fb5163684ae535b3689c535ef94493bd001f9cef17a10cab3a1fe916",
+    ".run/Verify specification.run.xml": "e401e673dc65f2df6e39bcf9ce3657f85aa861dd8f20328f7ff7cbfcaff7902e",
+    "AGENTS.md": "76e02f32eb9f8765841cf581264c5dca458fb581d776bc129efa9265c8cc711e",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "docs/BUILD_PROMPT_R01.md": "a564893dc69c44b494da5ce66bdb0ea17a7af2b3bb785487ab650889abe834f8",
+    "scripts/run_spec_tests.py": "4fd8748868ae42fadfc5826f5794003b11c3775f1f5e3f7462873d88e59a2ba5",
+    "scripts/verify_spec.py": "4836812666074ea7686e9a95444702e123af07221a361517e0aa712c07133bfe",
+    "tests/test_spec_integrity.py": "ee653df7763dfdbbd243a3dc5495c3ec5eb9c415e3a6524b8b380d58b07a9655"
+  },
+  "sections": {
+    "SPEC-01": {
+      "heading": "Mission",
+      "sha256": "df285a070c7a814d63507f9f551ddf63df96166652fe7ecad3531f576d258c5e"
+    },
+    "SPEC-02": {
+      "heading": "Development principles",
+      "sha256": "45242755aa1314f910e2479fe57be90f56257f72d35574bb922f61474fc3505e"
+    },
+    "SPEC-03": {
+      "heading": "PyCharm project and development environment",
+      "sha256": "36e59715b5ef3d207b81bfb8e0fae697d147864a5645e4b4f9a7cba9e6892c80"
+    },
+    "SPEC-04": {
+      "heading": "Persistent engineering memory",
+      "sha256": "85d261e77f98567b32de3383e881a8507a64c47a8f625acc5961f4c126eb2408"
+    },
+    "SPEC-05": {
+      "heading": "Requirements traceability",
+      "sha256": "8e563ef191a9a6ca08f08b79787661f27b77548005e21a86e3225b2bde6e46b9"
+    },
+    "SPEC-06": {
+      "heading": "Baseline management",
+      "sha256": "4179810f5a8a7102477d555c557654dcac22609028d971366154b91a0a44f421"
+    },
+    "SPEC-07": {
+      "heading": "Engineering regression testing",
+      "sha256": "38a71dce0fb8e90e85a3b706358917e264d889b6506b0df7f5ef1b54e2323ae2"
+    },
+    "SPEC-08": {
+      "heading": "Initial FreeCAD integration",
+      "sha256": "0a9e96db925f02577fc53cc7c0180bf4c3cdad909536388e3f1d9bc2f2fb2725"
+    },
+    "SPEC-09": {
+      "heading": "Regression integrity",
+      "sha256": "b2511ed8e3dae2fd7f4de949b3c4252ea68c4b0ce2b2ec1f1a58d50dcfb7d5f1"
+    },
+    "SPEC-10": {
+      "heading": "Visual verification",
+      "sha256": "863e2cb3418481ee9ad885f34a417ec0ee002f76929a679fa72311de40233474"
+    },
+    "SPEC-11": {
+      "heading": "Release verification",
+      "sha256": "dca3f0d14882dbfd1f50dbd160fef97b36b11d38b8a49a5d2c0f79b15fb48ae9"
+    },
+    "SPEC-12": {
+      "heading": "Repository architecture",
+      "sha256": "d5c5ae97b27b239f5019225d76c510dea8bc9e9597368150ee53876b69d8f86a"
+    },
+    "SPEC-13": {
+      "heading": "AI development governance",
+      "sha256": "48d537e6f2aa2ee4dd0a55e111df976e3e2377dc75ee79ac113701099f20f968"
+    },
+    "SPEC-14": {
+      "heading": "GitHub governance and owner authority",
+      "sha256": "f4b699a3dff3a67e805f1b1309568743415741fbbbc683048930314955780dd8"
+    },
+    "SPEC-15": {
+      "heading": "Continuous integration",
+      "sha256": "611e765ba1ecba0c28044054ac6ddc1dfc77068500e642b0dadcf502e6bf71fe"
+    },
+    "SPEC-16": {
+      "heading": "Project integration",
+      "sha256": "5a60857a862f46323e2e53ac8c238d94931e18b405ec7cfcd50191bc41f59093"
+    },
+    "SPEC-17": {
+      "heading": "Development environment regression testing",
+      "sha256": "5279a5e63294e9539101090404558bb5edab88765c2a51ba7a3663ffb4565c1d"
+    },
+    "SPEC-18": {
+      "heading": "Initial delivery and acceptance",
+      "sha256": "67dc22c8420d13a839209e51f580e30a7fc4a4e6b1f149177710f6c8f0508c1c"
+    },
+    "SPEC-19": {
+      "heading": "Specification and framework self-regression",
+      "sha256": "1b05a4edf82eb893af9596d0191dc908349b70ab6775d2b3c3703ae6d5b28085"
+    }
+  }
+}

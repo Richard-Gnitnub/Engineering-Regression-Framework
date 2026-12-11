@@ -1,0 +1,33 @@
+name: Specification regression
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  specification-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify against base revision where available
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -n "$BASE_SHA" ]] && git cat-file -e "$BASE_SHA:regression/r01-lock.json" 2>/dev/null; then
+            git show "$BASE_SHA:regression/r01-lock.json" > "$RUNNER_TEMP/trusted.json"
+            git show "$BASE_SHA:scripts/verify_spec.py" > "$RUNNER_TEMP/trusted_verify.py"
+            python3 "$RUNNER_TEMP/trusted_verify.py" --root "$GITHUB_WORKSPACE" --trusted-manifest "$RUNNER_TEMP/trusted.json"
+          else
+            echo 'No base lock available: bootstrap or push integrity only; independent owner review required.'
+            python3 scripts/verify_spec.py
+          fi
+      - name: Run positive and mutation regression tests
+        run: python3 scripts/run_spec_tests.py

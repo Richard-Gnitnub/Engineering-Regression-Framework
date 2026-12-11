@@ -1,0 +1,3 @@
+# Require the owner to review every path. Effective when present on base branch
+# and code-owner review is enforced by a repository ruleset or branch protection.
+* @Richard-Gnitnub
